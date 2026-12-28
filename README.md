@@ -108,6 +108,11 @@ Orbit has no account, analytics or ads. To find lyrics it sends the song's title
 Play a song in the app first. An app that was only just opened may not tell Windows about itself yet. For a browser tab with the wrong name, open the source menu at the top left and choose **Manage sessions**.
 </details>
 
+<details><summary><b>How do I play a file, or remove a folder?</b></summary>
+
+Right-click the song in Windows, choose **Open with** and pick Orbit. If it is not in the list, choose **Choose an app on your PC** and select `OrbitPlayer.exe` where you installed it. You can also drop files or folders on the window. To remove one, press `Q`, open **My files** and use **Remove** beside the folder or the cross beside the song. This only takes it out of Orbit; the files stay on your computer.
+</details>
+
 <details><summary><b>There are no lyrics, or they are early or late</b></summary>
 
 Orbit hides lyrics it cannot match with confidence. If the words are there but do not move, it found no timing for that recording. Press `T` to add your own `.lrc` file. Press `[` or `]` to shift the timing; Orbit remembers it for that song.
