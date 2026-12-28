@@ -1,0 +1,8 @@
+name: Idea
+description: Suggest something for Orbit
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: "What would you like Orbit to do?" }
+    validations: { required: true }

@@ -1,0 +1,130 @@
+<div align="center">
+
+<img src="images/icon.png" width="96" alt="">
+
+# Orbit Music Player
+
+**A cinematic music player for Windows that works with the Spotify, Apple Music and YouTube Music you already have.**
+
+Synced lyrics, 23 visualizers and a notch for your desktop. Free, with no account, no ads and no tracking.
+
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-111111?style=for-the-badge)](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest/download/Orbit-Setup-1.0.0.exe)
+
+[![Latest release](https://img.shields.io/github/v/release/gauravyadav016-png/orbit-music-player?color=c98a3a&label=release)](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/gauravyadav016-png/orbit-music-player/total?color=c98a3a)](https://github.com/gauravyadav016-png/orbit-music-player/releases)
+[![Stars](https://img.shields.io/github/stars/gauravyadav016-png/orbit-music-player?color=c98a3a)](https://github.com/gauravyadav016-png/orbit-music-player/stargazers)
+![Windows 10 and 11](https://img.shields.io/badge/Windows-10_%7C_11-555)
+
+<img src="images/visualizers.webp" width="800" alt="Orbit's visualizers with lyrics moving inside them">
+
+</div>
+
+## What it does
+
+- **Follows what you play.** Start a song in Spotify, Apple Music or YouTube Music and Orbit shows it and controls it. It plays your own music files too.
+- **Lyrics in time with the song**, shown only when they match the recording. Hindi and Punjabi appear in English letters, with the original script one key away.
+- **23 visualizers**, from a black hole to a neural garden, coloured by the album cover.
+- **A notch at the top of your screen** with the song, controls and lyrics. It steps aside for fullscreen apps.
+- **Floating lyrics** over any window, as large and as clear as you like.
+- **Six views:** Orbit, Cinema, Lyrics, Visualizer, Focus and Retro, with a working turntable.
+
+| | |
+|---|---|
+| ![Orbit view with cover and kinetic lyrics](images/orbit.jpg) | ![Cinema view](images/cinema.jpg) |
+| ![Editorial lyrics on paper](images/lyrics.jpg) | ![Retro view with a turntable and words on the record](images/retro.jpg) |
+| ![Event Horizon visualizer](images/visualizer-event-horizon.jpg) | ![Chromatic Ocean visualizer](images/visualizer-chromatic-ocean.jpg) |
+
+**The notch, open and hovered**
+
+![The desktop notch](images/notch.jpg)
+
+**Controls that change shape, and a liquid hub that opens beside them**
+
+<img src="images/controls.webp" width="720" alt="Play turning into pause, and the arrows passing through">
+
+<img src="images/hub.webp" width="720" alt="The liquid control hub opening">
+
+## Install
+
+1. [Download **Orbit-Setup-1.0.0.exe**](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest/download/Orbit-Setup-1.0.0.exe) (105 MB) and run it. It installs for you only and never asks for an administrator.
+2. Windows may say **"Windows protected your PC"**, because the installer has no paid signing certificate. Choose **More info**, then **Run anyway**.
+3. Play a song. Orbit finds it.
+
+To check the download first, compare this with `SHA256SUMS.txt` on the [release page](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest):
+
+```powershell
+Get-FileHash .\Orbit-Setup-1.0.0.exe
+```
+
+No installation wanted? Use [Orbit-Portable-1.0.0.exe](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest/download/Orbit-Portable-1.0.0.exe). It takes about 15 seconds to open.
+
+**Needs:** 64-bit Windows 10 or 11 and about 400 MB of disk. Built and tested on Windows 11. Reports from Windows 10 are welcome.
+**Remove:** Windows Settings, Apps, OrbitPlayer.
+
+## What works with each app
+
+| | Spotify | Apple Music | YouTube Music (Chrome) | Your files |
+|---|:---:|:---:|:---:|:---:|
+| Song, artist, cover | ✓ | ✓ | ✓ | ✓ |
+| Play, pause, next, previous | ✓ | ✓ | ✓ ¹ | ✓ |
+| Matched lyrics | ✓ | ✓ | ✓ | ✓ |
+| Move through the song | ✓ | – ² | ✓ | ✓ |
+| Shuffle and repeat | ✓ | – ² | – | ✓ |
+| Queue | – | – | – | ✓ |
+| Visualizers follow the sound | – ³ | – ³ | – ³ | ✓ |
+
+¹ When the page offers it. ² Apple's Windows app does not accept this from other apps. ³ Streaming apps do not share their sound, so the visuals move freely.
+
+Orbit uses the media controls built into Windows. You keep using your own apps and subscriptions. It does not download, record or unlock music.
+
+## Shortcuts
+
+| Key | Does | Key | Does |
+|---|---|---|---|
+| `Space` | Play or pause | `F` | Fullscreen |
+| `←` `→` | Back or forward 5 seconds | `L` | Show or hide lyrics |
+| `Ctrl` `←` `→` | Previous or next song | `D` | Lyrics on the desktop |
+| `↑` `↓` | Volume | `V` | Next visualizer |
+| `1` to `6` | The six views | `O` | English letters or original script |
+| `Q` | Queue and files | `N` | Show or hide the notch |
+
+From any app: `Ctrl Alt Space` plays or pauses, `Ctrl Alt ←` `→` changes the song, `Ctrl Alt L` shows floating lyrics and `Ctrl Alt O` the notch. Settings lists every shortcut.
+
+## Privacy
+
+Orbit has no account, analytics or ads. To find lyrics it sends the song's title, artist, album and length to [LRCLIB](https://lrclib.net). To find sharper covers it sends the title and artist to Apple's public music search. You can switch off both in Settings. Everything else stays on your computer.
+
+## Questions
+
+<details><summary><b>Orbit doesn't see my music</b></summary>
+
+Play a song in the app first. An app that was only just opened may not tell Windows about itself yet. For a browser tab with the wrong name, open the source menu at the top left and choose **Manage sessions**.
+</details>
+
+<details><summary><b>There are no lyrics, or they are early or late</b></summary>
+
+Orbit hides lyrics it cannot match with confidence. Press `T` to add your own `.lrc` file. Press `[` or `]` to shift the timing; Orbit remembers it for that song.
+</details>
+
+<details><summary><b>The notch is in my way</b></summary>
+
+Press `Ctrl Alt O`, or turn it off in Settings.
+</details>
+
+<details><summary><b>My laptop gets warm</b></summary>
+
+In Settings, lower **Detail** or turn on **Save power**.
+</details>
+
+<details><summary><b>Is it open source?</b></summary>
+
+No. Orbit is free to download and use, and this page holds the downloads, the guide and the issue list. The source code is private.
+</details>
+
+## Help and ideas
+
+[Report a problem or suggest something](https://github.com/gauravyadav016-png/orbit-music-player/issues/new/choose). If you like Orbit, a ⭐ helps other people find it, and **Watch → Custom → Releases** tells you about new versions.
+
+---
+
+<sub>Made by Gaurav Yadav. Free to use under the [licence](LICENSE.md). The song, cover and words in the pictures were made for testing. Orbit is independent and not affiliated with or endorsed by Spotify, Apple, Google or YouTube, whose names belong to their owners.</sub>
