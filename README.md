@@ -8,7 +8,7 @@
 
 Synced lyrics, 23 visualizers and a notch for your desktop. Free, with no account, no ads and no tracking.
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-111111?style=for-the-badge)](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest/download/Orbit-Setup-1.0.0.exe)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-b5722a?style=for-the-badge)](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest/download/Orbit-Setup-1.0.0.exe)
 
 [![Latest release](https://img.shields.io/github/v/release/gauravyadav016-png/orbit-music-player?color=c98a3a&label=release)](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/gauravyadav016-png/orbit-music-player/total?color=c98a3a)](https://github.com/gauravyadav016-png/orbit-music-player/releases)
