@@ -6,9 +6,9 @@
 
 **A cinematic music player for Windows that works with the Spotify, Apple Music and YouTube Music you already have.**
 
-Synced lyrics, 23 visualizers and a notch for your desktop. Free, with no account, no ads and no tracking.
+Synced lyrics, 21 visualizers and a notch for your desktop. Free, with no account, no ads and no tracking.
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-b5722a?style=for-the-badge)](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest/download/Orbit-Setup-1.0.0.exe)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-b5722a?style=for-the-badge)](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest/download/Orbit-Setup-1.0.1.exe)
 
 [![Latest release](https://img.shields.io/github/v/release/gauravyadav016-png/orbit-music-player?color=c98a3a&label=release)](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/gauravyadav016-png/orbit-music-player/total?color=c98a3a)](https://github.com/gauravyadav016-png/orbit-music-player/releases)
@@ -22,9 +22,10 @@ Synced lyrics, 23 visualizers and a notch for your desktop. Free, with no accoun
 ## What it does
 
 - **Follows what you play.** Start a song in Spotify, Apple Music or YouTube Music and Orbit shows it and controls it. It plays your own music files too.
-- **Lyrics in time with the song**, shown only when they match the recording. Hindi and Punjabi appear in English letters, with the original script one key away.
-- **23 visualizers**, from a black hole to a neural garden, coloured by the album cover.
-- **A notch at the top of your screen** with the song, controls and lyrics. It steps aside for fullscreen apps.
+- **Lyrics in time with the song**, timed only when they match the recording. When Orbit knows the words but not the timing, you can scroll them. Hindi and Punjabi appear in English letters, with the original script one key away.
+- **Eight lyric styles.** Rest the pointer on the lyrics button to preview them, change the script or shift the timing.
+- **21 visualizers**, from a black hole to a neural garden, coloured by the album cover.
+- **A notch at the top of your screen** with the song, controls and lyrics. It steps aside for fullscreen apps and while Orbit fills the screen.
 - **Floating lyrics** over any window, as large and as clear as you like.
 - **Six views:** Orbit, Cinema, Lyrics, Visualizer, Focus and Retro, with a working turntable.
 
@@ -33,6 +34,10 @@ Synced lyrics, 23 visualizers and a notch for your desktop. Free, with no accoun
 | ![Orbit view with cover and kinetic lyrics](images/orbit.jpg) | ![Cinema view](images/cinema.jpg) |
 | ![Editorial lyrics on paper](images/lyrics.jpg) | ![Retro view with a turntable and words on the record](images/retro.jpg) |
 | ![Event Horizon visualizer](images/visualizer-event-horizon.jpg) | ![Chromatic Ocean visualizer](images/visualizer-chromatic-ocean.jpg) |
+
+**Lyric styles, one hover away**
+
+<img src="images/lyric-styles.jpg" width="800" alt="The lyrics toolbar with a preview of the Aurora style">
 
 **The notch, open and hovered**
 
@@ -46,17 +51,19 @@ Synced lyrics, 23 visualizers and a notch for your desktop. Free, with no accoun
 
 ## Install
 
-1. [Download **Orbit-Setup-1.0.0.exe**](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest/download/Orbit-Setup-1.0.0.exe) (105 MB) and run it. It installs for you only and never asks for an administrator.
+1. [Download **Orbit-Setup-1.0.1.exe**](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest/download/Orbit-Setup-1.0.1.exe) (105 MB) and run it. It installs for you only and never asks for an administrator.
 2. Windows may say **"Windows protected your PC"**, because the installer has no paid signing certificate. Choose **More info**, then **Run anyway**.
 3. Play a song. Orbit finds it.
+
+Updating from an earlier version? Close Orbit and run the new installer. Your settings stay.
 
 To check the download first, compare this with `SHA256SUMS.txt` on the [release page](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest):
 
 ```powershell
-Get-FileHash .\Orbit-Setup-1.0.0.exe
+Get-FileHash .\Orbit-Setup-1.0.1.exe
 ```
 
-No installation wanted? Use [Orbit-Portable-1.0.0.exe](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest/download/Orbit-Portable-1.0.0.exe). It takes about 15 seconds to open.
+No installation wanted? Use [Orbit-Portable-1.0.1.exe](https://github.com/gauravyadav016-png/orbit-music-player/releases/latest/download/Orbit-Portable-1.0.1.exe). It takes about 15 seconds to open.
 
 **Needs:** 64-bit Windows 10 or 11 and about 400 MB of disk. Built and tested on Windows 11. Reports from Windows 10 are welcome.
 **Remove:** Windows Settings, Apps, OrbitPlayer.
@@ -103,7 +110,7 @@ Play a song in the app first. An app that was only just opened may not tell Wind
 
 <details><summary><b>There are no lyrics, or they are early or late</b></summary>
 
-Orbit hides lyrics it cannot match with confidence. Press `T` to add your own `.lrc` file. Press `[` or `]` to shift the timing; Orbit remembers it for that song.
+Orbit hides lyrics it cannot match with confidence. If the words are there but do not move, it found no timing for that recording. Press `T` to add your own `.lrc` file. Press `[` or `]` to shift the timing; Orbit remembers it for that song.
 </details>
 
 <details><summary><b>The notch is in my way</b></summary>
@@ -113,7 +120,7 @@ Press `Ctrl Alt O`, or turn it off in Settings.
 
 <details><summary><b>My laptop gets warm</b></summary>
 
-In Settings, lower **Detail** or turn on **Save power**.
+**Detail** starts at High. In Settings, lower it or turn on **Save power**.
 </details>
 
 <details><summary><b>Is it open source?</b></summary>
